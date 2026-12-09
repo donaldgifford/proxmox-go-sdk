@@ -25,7 +25,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: jefflinse/pr-semver-bump@v1.7.4
+      - uses: jefflinse/pr-semver-bump@9aaabf97f21c0fcabdd92dbb2b1e2930abb3b0de # v1.8.1
         id: bump
         name: Bump and Tag Version
         with:
